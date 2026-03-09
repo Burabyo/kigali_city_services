@@ -1,10 +1,10 @@
-# 🏙️ Kigali City Services & Places Directory
+#  Kigali City Services & Places Directory
 
 A Flutter mobile application to help Kigali residents locate and navigate to essential public services and lifestyle locations. Built with Firebase Authentication, Cloud Firestore, Google Maps, and Provider state management.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Details |
 |---|---|
@@ -22,12 +22,12 @@ A Flutter mobile application to help Kigali residents locate and navigate to ess
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 lib/
 ├── main.dart                   # App entry point & router
-├── firebase_options.dart       # ⚠️ Requires your Firebase credentials
+├── firebase_options.dart       #  Requires your Firebase credentials
 ├── models/
 │   ├── listing.dart            # Listing & Review models
 │   └── user_profile.dart       # UserProfile model
@@ -61,7 +61,7 @@ lib/
 
 ---
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Flutter SDK ≥ 3.0.0 installed
@@ -168,7 +168,7 @@ flutter run
 
 ---
 
-## 🗃️ Firestore Data Schema
+##  Firestore Data Schema
 
 ### `listings` collection
 ```json
@@ -212,7 +212,7 @@ flutter run
 
 ---
 
-## 📦 Key Dependencies
+##  Key Dependencies
 
 | Package | Purpose |
 |---|---|
@@ -227,7 +227,7 @@ flutter run
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 UI Widgets
@@ -248,6 +248,6 @@ Firebase (Auth, Firestore)
 
 ---
 
-## 🎨 Design
+##  Design
 
 Dark navy theme (`#0D1B2A`) with amber/gold accent (`#F5A623`), inspired by the provided UI mockup. All screens use a consistent color palette, card style, and typography.
