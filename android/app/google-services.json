@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004066677653",
+    "project_id": "kigali-city-services-2",
+    "storage_bucket": "kigali-city-services-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004066677653:android:2dea2b874e7cbe3fe9cc9c",
+        "android_client_info": {
+          "package_name": "com.kigali.cityservices"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArdP2u0E2tnbzoki5SOwFKkdwLVEpLD4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
